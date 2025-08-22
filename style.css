@@ -1,0 +1,10 @@
+.star{
+  color: rgb(180, 179, 179);
+  font-size: 2em;
+  cursor: pointer;
+}
+
+
+.selected{
+  color: gold;
+}
